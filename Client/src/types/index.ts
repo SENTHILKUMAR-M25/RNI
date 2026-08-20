@@ -77,6 +77,8 @@ export interface Project {
   viewCount: number;
   createdAt: string;
   company?: { id: string; name: string; logo?: string; slug: string };
+  builderName?: string;
+  developerName?: string;
   amenities?: Array<{ amenity: { id: string; name: string; icon?: string } }>;
   floorPlans?: Array<{
     id: string; name: string; type?: string; area?: number;
