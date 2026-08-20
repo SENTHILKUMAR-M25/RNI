@@ -33,7 +33,7 @@ export default function PropertyDetailPage() {
               <Badge variant="outline">{property.listingType === "SALE" ? "For Sale" : "For Rent"}</Badge>
               {property.isFeatured && <Badge variant="orange">Featured</Badge>}
             </div>
-            <h1 className="heading-lg mb-2 text-ink dark:text-white">{property.title}</h1>
+            <h1 className="heading-lg mb-2 text-ink">{property.title}</h1>
             <div className="flex items-center gap-2 text-muted-foreground">
               <MapPin size={16} className="text-[#49B51D]" />
               <span>{property.address}</span>
@@ -49,21 +49,21 @@ export default function PropertyDetailPage() {
             ].map((item) => (
               <Card key={item.label} className="rounded-2xl border-border p-3 text-center shadow-card">
                 <item.icon className="mx-auto mb-1 text-[#1F6FEB]" size={20} />
-                <span className="text-sm font-medium text-ink dark:text-white">{item.label}</span>
+                <span className="text-sm font-medium text-ink">{item.label}</span>
               </Card>
             ))}
           </div>
 
           {property.description && (
             <Card className="rounded-2xl border-border shadow-card">
-              <CardHeader><CardTitle className="text-ink dark:text-white">Description</CardTitle></CardHeader>
+              <CardHeader><CardTitle className="text-ink">Description</CardTitle></CardHeader>
               <CardContent><p className="whitespace-pre-line leading-relaxed text-muted-foreground">{property.description}</p></CardContent>
             </Card>
           )}
 
           {property.amenities && property.amenities.length > 0 && (
             <Card className="rounded-2xl border-border shadow-card">
-              <CardHeader><CardTitle className="text-ink dark:text-white">Amenities</CardTitle></CardHeader>
+              <CardHeader><CardTitle className="text-ink">Amenities</CardTitle></CardHeader>
               <CardContent>
                 <div className="grid grid-cols-2 gap-2 md:grid-cols-3">
                   {property.amenities.map((a) => (
@@ -81,7 +81,7 @@ export default function PropertyDetailPage() {
 
           {property.latitude && property.longitude && (
             <Card className="rounded-2xl border-border shadow-card">
-              <CardHeader><CardTitle className="text-ink dark:text-white">Location</CardTitle></CardHeader>
+              <CardHeader><CardTitle className="text-ink">Location</CardTitle></CardHeader>
               <CardContent>
                 <div className="flex h-64 items-center justify-center rounded-xl bg-gradient-to-br from-[#1F6FEB]/10 to-[#49B51D]/10 text-muted-foreground">
                   <div className="text-center">
@@ -97,15 +97,15 @@ export default function PropertyDetailPage() {
           )}
 
           <Card className="rounded-2xl border-border shadow-card">
-            <CardHeader><CardTitle className="text-ink dark:text-white">Property Details</CardTitle></CardHeader>
+            <CardHeader><CardTitle className="text-ink">Property Details</CardTitle></CardHeader>
             <CardContent>
               <div className="grid grid-cols-2 gap-4 text-sm md:grid-cols-3">
-                {property.furnishing && <div><span className="text-muted-foreground">Furnishing:</span> <span className="font-medium text-ink dark:text-white">{property.furnishing}</span></div>}
-                {property.floorNumber && <div><span className="text-muted-foreground">Floor:</span> <span className="font-medium text-ink dark:text-white">{property.floorNumber} / {property.totalFloors}</span></div>}
-                {property.age && <div><span className="text-muted-foreground">Age:</span> <span className="font-medium text-ink dark:text-white">{property.age}</span></div>}
-                {property.landmark && <div><span className="text-muted-foreground">Landmark:</span> <span className="font-medium text-ink dark:text-white">{property.landmark}</span></div>}
-                {property.pincode && <div><span className="text-muted-foreground">Pincode:</span> <span className="font-medium text-ink dark:text-white">{property.pincode}</span></div>}
-                <div><span className="text-muted-foreground">Status:</span> <span className="font-medium text-ink dark:text-white">{property.status}</span></div>
+                {property.furnishing && <div><span className="text-muted-foreground">Furnishing:</span> <span className="font-medium text-ink">{property.furnishing}</span></div>}
+                {property.floorNumber && <div><span className="text-muted-foreground">Floor:</span> <span className="font-medium text-ink">{property.floorNumber} / {property.totalFloors}</span></div>}
+                {property.age && <div><span className="text-muted-foreground">Age:</span> <span className="font-medium text-ink">{property.age}</span></div>}
+                {property.landmark && <div><span className="text-muted-foreground">Landmark:</span> <span className="font-medium text-ink">{property.landmark}</span></div>}
+                {property.pincode && <div><span className="text-muted-foreground">Pincode:</span> <span className="font-medium text-ink">{property.pincode}</span></div>}
+                <div><span className="text-muted-foreground">Status:</span> <span className="font-medium text-ink">{property.status}</span></div>
               </div>
             </CardContent>
           </Card>
@@ -128,13 +128,13 @@ export default function PropertyDetailPage() {
               </Button>
               {property.company && (
                 <div className="border-t border-border pt-4">
-                  <p className="mb-2 text-sm font-medium text-ink dark:text-white">Listed By</p>
+                  <p className="mb-2 text-sm font-medium text-ink">Listed By</p>
                   <p className="text-sm text-muted-foreground">{property.company.name}</p>
                 </div>
               )}
               {property.project && (
                 <div className="border-t border-border pt-4">
-                  <p className="mb-2 text-sm font-medium text-ink dark:text-white">Project</p>
+                  <p className="mb-2 text-sm font-medium text-ink">Project</p>
                   <a href={`/projects/${property.project.slug}`} className="flex items-center gap-1 text-sm font-semibold text-[#1F6FEB] hover:underline">
                     {property.project.name} <ExternalLink size={12} />
                   </a>

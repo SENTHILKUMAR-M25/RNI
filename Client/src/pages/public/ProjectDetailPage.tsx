@@ -21,7 +21,7 @@ export default function ProjectDetailPage() {
           </div>
 
           <div>
-            <h1 className="heading-lg mb-2 text-ink dark:text-white">Skyline Residences</h1>
+            <h1 className="heading-lg mb-2 text-ink">Skyline Residences</h1>
             <div className="flex items-center gap-2 text-muted-foreground">
               <MapPin size={16} className="text-[#49B51D]" />
               Whitefield, Bangalore, Karnataka
@@ -45,7 +45,7 @@ export default function ProjectDetailPage() {
           </div>
 
           <Card className="rounded-2xl border-border shadow-card">
-            <CardHeader><CardTitle className="text-ink dark:text-white">About Project</CardTitle></CardHeader>
+            <CardHeader><CardTitle className="text-ink">About Project</CardTitle></CardHeader>
             <CardContent>
               <p className="leading-relaxed text-muted-foreground">
                 Project description with complete details about the project, amenities, specifications, and floor plans.
@@ -54,7 +54,7 @@ export default function ProjectDetailPage() {
           </Card>
 
           <Card className="rounded-2xl border-border shadow-card">
-            <CardHeader><CardTitle className="text-ink dark:text-white">Location &amp; Connectivity</CardTitle></CardHeader>
+            <CardHeader><CardTitle className="text-ink">Location &amp; Connectivity</CardTitle></CardHeader>
             <CardContent>
               <div className="flex h-64 items-center justify-center rounded-xl bg-gradient-to-br from-[#1F6FEB]/10 to-[#49B51D]/10 text-muted-foreground">
                 <div className="text-center">
@@ -76,7 +76,7 @@ export default function ProjectDetailPage() {
               <Button className="w-full gap-2 bg-[#1F6FEB] font-semibold shadow-soft hover:bg-[#1F6FEB]/90"><Phone size={16} /> Enquire Now</Button>
               <Button variant="outline" className="w-full gap-2 border-[#49B51D]/40 font-semibold text-[#49B51D] hover:bg-brand-soft"><MessageCircle size={16} /> WhatsApp</Button>
               <div className="border-t border-border pt-4">
-                <p className="mb-2 text-sm font-medium text-ink dark:text-white">Possession</p>
+                <p className="mb-2 text-sm font-medium text-ink">Possession</p>
                 <p className="flex items-center gap-1 text-sm text-muted-foreground">
                   <Calendar size={14} className="text-[#1F6FEB]" /> December 2026
                 </p>

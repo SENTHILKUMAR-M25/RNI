@@ -19,9 +19,9 @@ export default function ProjectsPage() {
   const meta = data?.meta;
 
   const statusColors: Record<string, string> = {
-    UPCOMING: "bg-blue-100 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300",
-    UNDER_CONSTRUCTION: "bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300",
-    COMPLETED: "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300",
+    UPCOMING: "bg-blue-100 text-blue-700",
+    UNDER_CONSTRUCTION: "bg-amber-100 text-amber-700",
+    COMPLETED: "bg-emerald-100 text-emerald-700",
   };
 
   return (
@@ -49,7 +49,7 @@ export default function ProjectsPage() {
         <Card>
           <CardContent className="p-12 text-center text-muted-foreground">
             <Building2 size={48} className="mx-auto mb-4 text-[#1F6FEB]/40" />
-            <p className="text-lg font-medium text-ink dark:text-white">No projects found</p>
+            <p className="text-lg font-medium text-ink">No projects found</p>
             <p className="mt-1 text-sm">Try adjusting your search</p>
           </CardContent>
         </Card>
@@ -75,7 +75,7 @@ export default function ProjectsPage() {
                     </div>
                   </div>
                   <CardContent className="p-5">
-                    <h3 className="text-lg font-semibold text-ink transition-colors group-hover:text-[#1F6FEB] dark:text-white">{p.name}</h3>
+                    <h3 className="text-lg font-semibold text-ink transition-colors group-hover:text-[#1F6FEB]">{p.name}</h3>
                     <div className="mt-1.5 flex items-center gap-1 text-sm text-muted-foreground">
                       <MapPin size={14} className="text-[#49B51D]" /> {p.locality || p.city}, {p.city}
                     </div>

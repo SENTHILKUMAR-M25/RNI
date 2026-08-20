@@ -86,7 +86,7 @@ export default function LoginPage() {
 
           <Card className="rounded-2xl border-border shadow-card">
             <CardHeader className="space-y-1 pb-6 text-center">
-              <CardTitle className="text-2xl font-bold text-ink dark:text-white">Welcome Back</CardTitle>
+              <CardTitle className="text-2xl font-bold text-ink">Welcome Back</CardTitle>
               <CardDescription>Sign in to your account</CardDescription>
             </CardHeader>
             <CardContent>

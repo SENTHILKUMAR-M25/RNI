@@ -4,11 +4,10 @@ import { RootState } from "@/store";
 import { logout } from "@/store/slices/authSlice";
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/logo";
-import { useTheme } from "@/components/theme-provider";
 import { cn } from "@/lib/utils";
 import {
   LayoutDashboard, Building2, FolderOpen, Users, KanbanSquare, BarChart3, FileText,
-  Settings, LogOut, Menu, X, Bell, Sun, Moon, HelpCircle,
+  Settings, LogOut, Menu, X, Bell, HelpCircle,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -42,7 +41,6 @@ export default function DashboardLayout() {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const { user } = useSelector((state: RootState) => state.auth);
-  const { resolvedTheme, toggleTheme } = useTheme();
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const handleLogout = () => {
@@ -132,7 +130,7 @@ export default function DashboardLayout() {
             <button
               type="button"
               onClick={handleLogout}
-              className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-red-50 hover:text-red-600 dark:hover:bg-red-950/40"
+              className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-red-50 hover:text-red-600"
               aria-label="Logout"
             >
               <LogOut size={17} />
@@ -158,15 +156,6 @@ export default function DashboardLayout() {
           <Button variant="ghost" size="icon-sm" className="relative text-muted-foreground" aria-label="Notifications">
             <Bell size={18} />
             <span className="absolute right-2 top-2 h-2 w-2 rounded-full bg-[#F36B21] ring-2 ring-background" aria-hidden="true" />
-          </Button>
-
-          <Button
-            variant="ghost"
-            size="icon-sm"
-            onClick={toggleTheme}
-            aria-label={resolvedTheme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-          >
-            {resolvedTheme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
           </Button>
 
           <Button variant="ghost" size="icon-sm" className="text-muted-foreground" aria-label="Help">

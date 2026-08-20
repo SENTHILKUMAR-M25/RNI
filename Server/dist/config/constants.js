@@ -1,0 +1,28 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.CRM_DEFAULT_PROVIDER = exports.REDIS_PASSWORD = exports.REDIS_PORT = exports.REDIS_HOST = exports.EMAIL_FROM = exports.SMTP_PASS = exports.SMTP_USER = exports.SMTP_PORT = exports.SMTP_HOST = exports.CLOUDINARY_API_SECRET = exports.CLOUDINARY_API_KEY = exports.CLOUDINARY_CLOUD_NAME = exports.OTP_EXPIRY_MINUTES = exports.JWT_REFRESH_EXPIRES_IN = exports.JWT_EXPIRES_IN = exports.JWT_REFRESH_SECRET = exports.JWT_SECRET = exports.RATE_LIMIT_MAX_REQUESTS = exports.RATE_LIMIT_WINDOW_MS = exports.CORS_ORIGINS = exports.FRONTEND_URL = exports.API_VERSION = exports.PORT = exports.NODE_ENV = void 0;
+exports.NODE_ENV = process.env.NODE_ENV || "development";
+exports.PORT = parseInt(process.env.PORT || "5000", 10);
+exports.API_VERSION = process.env.API_VERSION || "v1";
+exports.FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
+exports.CORS_ORIGINS = (process.env.CORS_ORIGINS || "http://localhost:5173").split(",");
+exports.RATE_LIMIT_WINDOW_MS = parseInt(process.env.RATE_LIMIT_WINDOW_MS || "900000", 10);
+exports.RATE_LIMIT_MAX_REQUESTS = parseInt(process.env.RATE_LIMIT_MAX_REQUESTS || "100", 10);
+exports.JWT_SECRET = process.env.JWT_SECRET || "fallback-secret-do-not-use-in-prod";
+exports.JWT_REFRESH_SECRET = process.env.JWT_REFRESH_SECRET || "fallback-refresh-secret";
+exports.JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN || "15m";
+exports.JWT_REFRESH_EXPIRES_IN = process.env.JWT_REFRESH_EXPIRES_IN || "7d";
+exports.OTP_EXPIRY_MINUTES = parseInt(process.env.OTP_EXPIRY_MINUTES || "10", 10);
+exports.CLOUDINARY_CLOUD_NAME = process.env.CLOUDINARY_CLOUD_NAME || "";
+exports.CLOUDINARY_API_KEY = process.env.CLOUDINARY_API_KEY || "";
+exports.CLOUDINARY_API_SECRET = process.env.CLOUDINARY_API_SECRET || "";
+exports.SMTP_HOST = process.env.SMTP_HOST || "smtp.gmail.com";
+exports.SMTP_PORT = parseInt(process.env.SMTP_PORT || "587", 10);
+exports.SMTP_USER = process.env.SMTP_USER || "";
+exports.SMTP_PASS = process.env.SMTP_PASS || "";
+exports.EMAIL_FROM = process.env.EMAIL_FROM || "noreply@rniplatform.com";
+exports.REDIS_HOST = process.env.REDIS_HOST || "localhost";
+exports.REDIS_PORT = parseInt(process.env.REDIS_PORT || "6379", 10);
+exports.REDIS_PASSWORD = process.env.REDIS_PASSWORD || "";
+exports.CRM_DEFAULT_PROVIDER = process.env.CRM_DEFAULT_PROVIDER || "funnelworkz";
+//# sourceMappingURL=constants.js.map

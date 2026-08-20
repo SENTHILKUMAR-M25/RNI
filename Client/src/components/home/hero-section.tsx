@@ -18,12 +18,12 @@ export default function HeroSection() {
 
       <div className="section-shell relative grid items-center gap-14 py-16 md:py-24 lg:grid-cols-2 lg:gap-10">
         <div className="max-w-2xl">
-          <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-white/70 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[#49B51D] shadow-soft backdrop-blur dark:bg-slate-900/70">
+          <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-white/70 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[#49B51D] shadow-soft backdrop-blur">
             <Sparkles size={14} className="text-[#F36B21]" />
             India&apos;s Trusted Real Estate Network
           </span>
 
-          <h1 className="mt-6 text-4xl font-bold leading-[1.08] tracking-tight text-ink dark:text-white sm:text-5xl lg:text-6xl">
+          <h1 className="mt-6 text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-6xl">
             Find Your Dream Home from{" "}
             <span className="text-gradient-brand">
               Verified Professionals
@@ -59,7 +59,7 @@ export default function HeroSection() {
             {trustBadges.map((badge) => (
               <li
                 key={badge.label}
-                className="flex items-center gap-2 rounded-xl border border-border bg-white/80 px-3 py-2.5 text-xs font-medium text-ink-soft shadow-card backdrop-blur transition-colors hover:border-brand/40 dark:bg-slate-900/60"
+                className="flex items-center gap-2 rounded-xl border border-border bg-white/80 px-3 py-2.5 text-xs font-medium text-ink-soft shadow-card backdrop-blur transition-colors hover:border-brand/40"
               >
                 <badge.icon size={16} className="shrink-0 text-[#49B51D]" />
                 {badge.label}

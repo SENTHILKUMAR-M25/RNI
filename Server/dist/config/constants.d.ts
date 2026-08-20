@@ -1,0 +1,25 @@
+export declare const NODE_ENV: string;
+export declare const PORT: number;
+export declare const API_VERSION: string;
+export declare const FRONTEND_URL: string;
+export declare const CORS_ORIGINS: string[];
+export declare const RATE_LIMIT_WINDOW_MS: number;
+export declare const RATE_LIMIT_MAX_REQUESTS: number;
+export declare const JWT_SECRET: string;
+export declare const JWT_REFRESH_SECRET: string;
+export declare const JWT_EXPIRES_IN: string;
+export declare const JWT_REFRESH_EXPIRES_IN: string;
+export declare const OTP_EXPIRY_MINUTES: number;
+export declare const CLOUDINARY_CLOUD_NAME: string;
+export declare const CLOUDINARY_API_KEY: string;
+export declare const CLOUDINARY_API_SECRET: string;
+export declare const SMTP_HOST: string;
+export declare const SMTP_PORT: number;
+export declare const SMTP_USER: string;
+export declare const SMTP_PASS: string;
+export declare const EMAIL_FROM: string;
+export declare const REDIS_HOST: string;
+export declare const REDIS_PORT: number;
+export declare const REDIS_PASSWORD: string;
+export declare const CRM_DEFAULT_PROVIDER: string;
+//# sourceMappingURL=constants.d.ts.map

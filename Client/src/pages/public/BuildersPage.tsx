@@ -35,7 +35,7 @@ export default function BuildersPage() {
                       <Building2 size={26} />
                     </span>
                     <div>
-                      <h3 className="font-semibold text-ink dark:text-white">{b.name}</h3>
+                      <h3 className="font-semibold text-ink">{b.name}</h3>
                       <div className="mt-0.5 flex items-center gap-1 text-sm text-muted-foreground">
                         <MapPin size={14} className="text-[#49B51D]" /> {b.city}
                       </div>
@@ -44,18 +44,18 @@ export default function BuildersPage() {
 
                   <div className="mt-5 grid grid-cols-3 gap-2 rounded-xl bg-muted/40 p-3 text-center">
                     <div>
-                      <p className="flex items-center justify-center gap-1 text-sm font-bold text-ink dark:text-white">
+                      <p className="flex items-center justify-center gap-1 text-sm font-bold text-ink">
                         <Star size={13} className="fill-amber-400 text-amber-400" /> {b.rating.toFixed(1)}
                       </p>
                       <p className="text-[11px] text-muted-foreground">Rating</p>
                     </div>
                     <div>
-                      <p className="text-sm font-bold text-ink dark:text-white">{b.projects}</p>
+                      <p className="text-sm font-bold text-ink">{b.projects}</p>
                       <p className="text-[11px] text-muted-foreground">Projects</p>
                     </div>
                     <div className="flex items-center justify-center">
                       {b.isVerified ? (
-                        <Badge className="bg-emerald-50 text-emerald-700 hover:bg-emerald-50 dark:bg-emerald-500/15 dark:text-emerald-300">
+                        <Badge className="bg-emerald-50 text-emerald-700 hover:bg-emerald-50">
                           <BadgeCheck size={12} /> Verified
                         </Badge>
                       ) : (

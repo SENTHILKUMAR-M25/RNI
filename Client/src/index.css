@@ -33,34 +33,6 @@
     --radius: 0.75rem; /* 12px */
   }
 
-  .dark {
-    --background: 222 47% 7%; /* slate-950 */
-    --foreground: 210 40% 98%;
-    --card: 222 47% 9%;
-    --card-foreground: 210 40% 98%;
-    --primary: 217 91% 60%; /* lighter blue for contrast */
-    --primary-foreground: 222 47% 6%;
-    --secondary: 217 33% 17%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217 33% 15%;
-    --muted-foreground: 215 20% 65%;
-    --accent: 217 33% 17%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 63% 50%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 217 33% 17%;
-    --input: 217 33% 17%;
-    --ring: 217 91% 60%;
-
-    --brand: 100 60% 48%;
-    --brand-foreground: 0 0% 100%;
-    --brand-soft: 100 40% 16%;
-
-    --orange: 21 92% 58%;
-    --orange-foreground: 0 0% 100%;
-    --orange-soft: 21 60% 16%;
-  }
-
   * {
     @apply border-border;
   }
@@ -154,8 +126,5 @@
 
   .glass {
     @apply border border-white/20 bg-white/80 backdrop-blur-xl;
-  }
-  .dark .glass {
-    @apply border-white/10 bg-slate-900/60;
   }
 }

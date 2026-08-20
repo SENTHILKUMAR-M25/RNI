@@ -1,0 +1,514 @@
+import { ProjectInput, ProjectUpdateInput } from "../validators/project.validator";
+import { Prisma } from "@prisma/client";
+declare class ProjectService {
+    private buildWhereClause;
+    create(input: ProjectInput, userId: string): Promise<{
+        id: string;
+        status: import(".prisma/client").$Enums.ProjectStatus;
+        isApproved: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        company: {
+            id: string;
+            name: string;
+            slug: string;
+            logo: string | null;
+        } | null;
+        _count: {
+            properties: number;
+            leads: number;
+        };
+        name: string;
+        type: string | null;
+        slug: string;
+        description: string | null;
+        shortDescription: string | null;
+        coverImage: string | null;
+        images: string[];
+        videoUrl: string | null;
+        city: string;
+        state: string;
+        address: string;
+        locality: string | null;
+        landmark: string | null;
+        pincode: string | null;
+        latitude: number | null;
+        longitude: number | null;
+        isFeatured: boolean;
+        viewCount: number;
+        enquiryCount: number;
+        amenities: {
+            amenity: {
+                id: string;
+                name: string;
+                icon: string | null;
+                category: string | null;
+            };
+        }[];
+        companyId: string | null;
+        createdBy: string;
+        reraNumber: string | null;
+        brochureUrl: string | null;
+        totalUnits: number | null;
+        availableUnits: number | null;
+        minPrice: Prisma.Decimal | null;
+        maxPrice: Prisma.Decimal | null;
+        minArea: number | null;
+        maxArea: number | null;
+        possessionDate: Date | null;
+        launchDate: Date | null;
+        reraUrl: string | null;
+        developerName: string | null;
+        builderName: string | null;
+        floorPlans: {
+            id: string;
+            name: string;
+            type: string | null;
+            price: Prisma.Decimal | null;
+            area: number | null;
+            bedrooms: number | null;
+            bathrooms: number | null;
+            image: string | null;
+        }[];
+    }>;
+    getById(id: string): Promise<{
+        id: string;
+        status: import(".prisma/client").$Enums.ProjectStatus;
+        isApproved: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        company: {
+            id: string;
+            name: string;
+            slug: string;
+            logo: string | null;
+        } | null;
+        _count: {
+            properties: number;
+            leads: number;
+        };
+        name: string;
+        type: string | null;
+        slug: string;
+        description: string | null;
+        shortDescription: string | null;
+        coverImage: string | null;
+        images: string[];
+        videoUrl: string | null;
+        city: string;
+        state: string;
+        address: string;
+        locality: string | null;
+        landmark: string | null;
+        pincode: string | null;
+        latitude: number | null;
+        longitude: number | null;
+        isFeatured: boolean;
+        viewCount: number;
+        enquiryCount: number;
+        amenities: {
+            amenity: {
+                id: string;
+                name: string;
+                icon: string | null;
+                category: string | null;
+            };
+        }[];
+        companyId: string | null;
+        createdBy: string;
+        reraNumber: string | null;
+        brochureUrl: string | null;
+        totalUnits: number | null;
+        availableUnits: number | null;
+        minPrice: Prisma.Decimal | null;
+        maxPrice: Prisma.Decimal | null;
+        minArea: number | null;
+        maxArea: number | null;
+        possessionDate: Date | null;
+        launchDate: Date | null;
+        reraUrl: string | null;
+        developerName: string | null;
+        builderName: string | null;
+        floorPlans: {
+            id: string;
+            name: string;
+            type: string | null;
+            price: Prisma.Decimal | null;
+            area: number | null;
+            bedrooms: number | null;
+            bathrooms: number | null;
+            image: string | null;
+        }[];
+    }>;
+    getBySlug(slug: string): Promise<{
+        viewCount: number;
+        id: string;
+        status: import(".prisma/client").$Enums.ProjectStatus;
+        isApproved: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        company: {
+            id: string;
+            name: string;
+            slug: string;
+            logo: string | null;
+        } | null;
+        _count: {
+            properties: number;
+            leads: number;
+        };
+        name: string;
+        type: string | null;
+        slug: string;
+        description: string | null;
+        shortDescription: string | null;
+        coverImage: string | null;
+        images: string[];
+        videoUrl: string | null;
+        city: string;
+        state: string;
+        address: string;
+        locality: string | null;
+        landmark: string | null;
+        pincode: string | null;
+        latitude: number | null;
+        longitude: number | null;
+        isFeatured: boolean;
+        enquiryCount: number;
+        amenities: {
+            amenity: {
+                id: string;
+                name: string;
+                icon: string | null;
+                category: string | null;
+            };
+        }[];
+        companyId: string | null;
+        createdBy: string;
+        reraNumber: string | null;
+        brochureUrl: string | null;
+        totalUnits: number | null;
+        availableUnits: number | null;
+        minPrice: Prisma.Decimal | null;
+        maxPrice: Prisma.Decimal | null;
+        minArea: number | null;
+        maxArea: number | null;
+        possessionDate: Date | null;
+        launchDate: Date | null;
+        reraUrl: string | null;
+        developerName: string | null;
+        builderName: string | null;
+        floorPlans: {
+            id: string;
+            name: string;
+            type: string | null;
+            price: Prisma.Decimal | null;
+            area: number | null;
+            bedrooms: number | null;
+            bathrooms: number | null;
+            image: string | null;
+        }[];
+    }>;
+    getPublicProjects(query: Record<string, any>): Promise<{
+        projects: {
+            id: string;
+            status: import(".prisma/client").$Enums.ProjectStatus;
+            isApproved: boolean;
+            createdAt: Date;
+            updatedAt: Date;
+            company: {
+                id: string;
+                name: string;
+                slug: string;
+                logo: string | null;
+            } | null;
+            _count: {
+                properties: number;
+                leads: number;
+            };
+            name: string;
+            type: string | null;
+            slug: string;
+            description: string | null;
+            shortDescription: string | null;
+            coverImage: string | null;
+            images: string[];
+            videoUrl: string | null;
+            city: string;
+            state: string;
+            address: string;
+            locality: string | null;
+            landmark: string | null;
+            pincode: string | null;
+            latitude: number | null;
+            longitude: number | null;
+            isFeatured: boolean;
+            viewCount: number;
+            enquiryCount: number;
+            amenities: {
+                amenity: {
+                    id: string;
+                    name: string;
+                    icon: string | null;
+                    category: string | null;
+                };
+            }[];
+            companyId: string | null;
+            createdBy: string;
+            reraNumber: string | null;
+            brochureUrl: string | null;
+            totalUnits: number | null;
+            availableUnits: number | null;
+            minPrice: Prisma.Decimal | null;
+            maxPrice: Prisma.Decimal | null;
+            minArea: number | null;
+            maxArea: number | null;
+            possessionDate: Date | null;
+            launchDate: Date | null;
+            reraUrl: string | null;
+            developerName: string | null;
+            builderName: string | null;
+            floorPlans: {
+                id: string;
+                name: string;
+                type: string | null;
+                price: Prisma.Decimal | null;
+                area: number | null;
+                bedrooms: number | null;
+                bathrooms: number | null;
+                image: string | null;
+            }[];
+        }[];
+        meta: {
+            total: number;
+            page: number;
+            limit: number;
+            totalPages: number;
+            hasNext: boolean;
+            hasPrev: boolean;
+        };
+    }>;
+    getAdminProjects(query: Record<string, any>, tenantId?: string): Promise<{
+        projects: {
+            id: string;
+            status: import(".prisma/client").$Enums.ProjectStatus;
+            isApproved: boolean;
+            createdAt: Date;
+            updatedAt: Date;
+            company: {
+                id: string;
+                name: string;
+                slug: string;
+                logo: string | null;
+            } | null;
+            _count: {
+                properties: number;
+                leads: number;
+            };
+            name: string;
+            type: string | null;
+            slug: string;
+            description: string | null;
+            shortDescription: string | null;
+            coverImage: string | null;
+            images: string[];
+            videoUrl: string | null;
+            city: string;
+            state: string;
+            address: string;
+            locality: string | null;
+            landmark: string | null;
+            pincode: string | null;
+            latitude: number | null;
+            longitude: number | null;
+            isFeatured: boolean;
+            viewCount: number;
+            enquiryCount: number;
+            amenities: {
+                amenity: {
+                    id: string;
+                    name: string;
+                    icon: string | null;
+                    category: string | null;
+                };
+            }[];
+            companyId: string | null;
+            createdBy: string;
+            reraNumber: string | null;
+            brochureUrl: string | null;
+            totalUnits: number | null;
+            availableUnits: number | null;
+            minPrice: Prisma.Decimal | null;
+            maxPrice: Prisma.Decimal | null;
+            minArea: number | null;
+            maxArea: number | null;
+            possessionDate: Date | null;
+            launchDate: Date | null;
+            reraUrl: string | null;
+            developerName: string | null;
+            builderName: string | null;
+            floorPlans: {
+                id: string;
+                name: string;
+                type: string | null;
+                price: Prisma.Decimal | null;
+                area: number | null;
+                bedrooms: number | null;
+                bathrooms: number | null;
+                image: string | null;
+            }[];
+        }[];
+        meta: {
+            total: number;
+            page: number;
+            limit: number;
+            totalPages: number;
+            hasNext: boolean;
+            hasPrev: boolean;
+        };
+    }>;
+    update(id: string, input: ProjectUpdateInput): Promise<{
+        id: string;
+        status: import(".prisma/client").$Enums.ProjectStatus;
+        isApproved: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        company: {
+            id: string;
+            name: string;
+            slug: string;
+            logo: string | null;
+        } | null;
+        _count: {
+            properties: number;
+            leads: number;
+        };
+        name: string;
+        type: string | null;
+        slug: string;
+        description: string | null;
+        shortDescription: string | null;
+        coverImage: string | null;
+        images: string[];
+        videoUrl: string | null;
+        city: string;
+        state: string;
+        address: string;
+        locality: string | null;
+        landmark: string | null;
+        pincode: string | null;
+        latitude: number | null;
+        longitude: number | null;
+        isFeatured: boolean;
+        viewCount: number;
+        enquiryCount: number;
+        amenities: {
+            amenity: {
+                id: string;
+                name: string;
+                icon: string | null;
+                category: string | null;
+            };
+        }[];
+        companyId: string | null;
+        createdBy: string;
+        reraNumber: string | null;
+        brochureUrl: string | null;
+        totalUnits: number | null;
+        availableUnits: number | null;
+        minPrice: Prisma.Decimal | null;
+        maxPrice: Prisma.Decimal | null;
+        minArea: number | null;
+        maxArea: number | null;
+        possessionDate: Date | null;
+        launchDate: Date | null;
+        reraUrl: string | null;
+        developerName: string | null;
+        builderName: string | null;
+        floorPlans: {
+            id: string;
+            name: string;
+            type: string | null;
+            price: Prisma.Decimal | null;
+            area: number | null;
+            bedrooms: number | null;
+            bathrooms: number | null;
+            image: string | null;
+        }[];
+    }>;
+    delete(id: string): Promise<{
+        message: string;
+    }>;
+    approve(id: string): Promise<{
+        id: string;
+        status: import(".prisma/client").$Enums.ProjectStatus;
+        isApproved: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        company: {
+            id: string;
+            name: string;
+            slug: string;
+            logo: string | null;
+        } | null;
+        _count: {
+            properties: number;
+            leads: number;
+        };
+        name: string;
+        type: string | null;
+        slug: string;
+        description: string | null;
+        shortDescription: string | null;
+        coverImage: string | null;
+        images: string[];
+        videoUrl: string | null;
+        city: string;
+        state: string;
+        address: string;
+        locality: string | null;
+        landmark: string | null;
+        pincode: string | null;
+        latitude: number | null;
+        longitude: number | null;
+        isFeatured: boolean;
+        viewCount: number;
+        enquiryCount: number;
+        amenities: {
+            amenity: {
+                id: string;
+                name: string;
+                icon: string | null;
+                category: string | null;
+            };
+        }[];
+        companyId: string | null;
+        createdBy: string;
+        reraNumber: string | null;
+        brochureUrl: string | null;
+        totalUnits: number | null;
+        availableUnits: number | null;
+        minPrice: Prisma.Decimal | null;
+        maxPrice: Prisma.Decimal | null;
+        minArea: number | null;
+        maxArea: number | null;
+        possessionDate: Date | null;
+        launchDate: Date | null;
+        reraUrl: string | null;
+        developerName: string | null;
+        builderName: string | null;
+        floorPlans: {
+            id: string;
+            name: string;
+            type: string | null;
+            price: Prisma.Decimal | null;
+            area: number | null;
+            bedrooms: number | null;
+            bathrooms: number | null;
+            image: string | null;
+        }[];
+    }>;
+}
+export declare const projectService: ProjectService;
+export {};
+//# sourceMappingURL=project.service.d.ts.map

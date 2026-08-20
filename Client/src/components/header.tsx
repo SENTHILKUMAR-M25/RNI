@@ -1,10 +1,9 @@
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { Menu, X, Search, Phone, Mail, Plus, ArrowUpRight, Moon, Sun } from "lucide-react";
+import { Menu, X, Search, Phone, Mail, Plus, ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/logo";
-import { useTheme } from "@/components/theme-provider";
 
 const navItems = [
   { href: "/properties", label: "Buy", match: (path: string, search: string) => path === "/properties" && search === "?listingType=SALE" },
@@ -22,7 +21,6 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const { resolvedTheme, toggleTheme } = useTheme();
   const location = useLocation();
 
   useEffect(() => {
@@ -95,16 +93,6 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <Button
-              variant="ghost"
-              size="icon"
-              className="text-muted-foreground hover:text-primary"
-              aria-label={resolvedTheme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-              onClick={toggleTheme}
-            >
-              {resolvedTheme === "dark" ? <Sun size={19} /> : <Moon size={19} />}
-            </Button>
-
             <Button
               variant="ghost"
               size="icon"

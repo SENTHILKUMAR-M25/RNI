@@ -30,7 +30,7 @@ export default function ContactPage() {
                       <item.icon size={18} />
                     </span>
                     <div>
-                      <h3 className="font-semibold text-ink dark:text-white">{item.title}</h3>
+                      <h3 className="font-semibold text-ink">{item.title}</h3>
                       {item.details.map((d) => (
                         <p key={d} className="mt-0.5 text-sm text-muted-foreground">{d}</p>
                       ))}
@@ -42,7 +42,7 @@ export default function ContactPage() {
 
             <Card className="rounded-2xl border-border shadow-card lg:col-span-2">
               <CardHeader>
-                <CardTitle className="text-ink dark:text-white">Send us a message</CardTitle>
+                <CardTitle className="text-ink">Send us a message</CardTitle>
               </CardHeader>
               <CardContent>
                 <form className="space-y-4">
